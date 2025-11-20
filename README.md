@@ -1,18 +1,30 @@
-## Getting Started
+# Práctica de Tiempos
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Información General
+- **Título:** Tiempos
+- **Asignatura:** Estructura de Datos
+- **Carrera:** Computación
+- **Estudiante:** Janelly Dayanna Chacha Vélez
+- **Fecha:** 20/11/2025
+- **Profesor:** Ing. Pablo Torres
 
-## Folder Structure
+## Descripción
+Este proyecto implementa tres métodos de ordenamiento en Java: Burbuja Mejorado, Shell Sort y Merge Sort.  
+El programa genera un arreglo aleatorio, aplica cada algoritmo sobre una copia del mismo arreglo y mide el tiempo que tarda en ejecutarse.  
+Los resultados se muestran en consola mediante la clase `Results`.
 
-The workspace contains two folders by default, where:
+## Estructura del Proyecto
+/src
+├── controllers
+│ └── SortMethods.java
+├── models
+│ └── Results.java
+└── App.java
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## Funcionalidad
+- **SortMethods:** contiene las implementaciones de Burbuja Mejorado, Shell Sort y Merge Sort.
+- **Results:** almacena nombre del método, tamaño de la muestra y tiempo de ejecución.
+- **App:** genera datos, ejecuta los algoritmos y muestra los resultados.
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+![alt text](assets/image.png)
